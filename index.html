@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Correspondence Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="parlor-container">
+        <div class="ledger-counter" id="ledger-count">Page 1 of 24</div>
+
+        <div class="letter-wrapper" onclick="unveilLetter()">
+            <div class="missive" id="missive-card">
+                
+                <div class="stationery-face card-front">
+                    <div class="prompt-text" id="inquiry-text">Loading prompt...</div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="parlor-controls">
+            <button class="btn-missive" id="back-btn" onclick="returnPage()">— Previous Page</button>
+            <button class="btn-missive" id="forward-btn" onclick="advancePage()">Next Page —</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
